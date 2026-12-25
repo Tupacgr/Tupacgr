@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Fronx</h1>
-<h3 align="center">A passionate 18-year-old programmer from Greece.</h3>
+<h3 align="center">A passionate 19-year-old programmer from Greece.</h3>
 
 - 🎓 Undergraduate student in Computer Science (Informatics) at AUEB (Athens University of Economics and Business)
 
